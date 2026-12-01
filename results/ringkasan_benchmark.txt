@@ -1,0 +1,10 @@
+=== RINGKASAN EVALUASI PROTOTIPE AWAL UIE ===
+Total Parameter      : 106,285 (0.106 M)
+Ukuran PyTorch FP32  : 0.41 MB
+Ukuran ONNX FP32     : 3.62 MB
+Max Diff PT vs ONNX  : 3.44e-04
+
+PyTorch_1T         :  430.67 ms |   2.32 FPS
+PyTorch_4T         :  406.61 ms |   2.46 FPS
+ONNX_1T            :  407.64 ms |   2.45 FPS
+ONNX_4T            :  327.13 ms |   3.06 FPS
